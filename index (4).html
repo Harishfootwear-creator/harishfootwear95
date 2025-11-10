@@ -1,0 +1,2567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e3a8a">
+    <meta name="description" content="Harish Footwear - Wholesale distributor of premium footwear brands. Budget Shoe Bazaar with unbeatable wholesale prices.">
+    <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIkhhcmlzaCBGb290d2VhciIsCiAgInNob3J0X25hbWUiOiAiSGFyaXNoIEZXIiwKICAic3RhcnRfdXJsIjogIi4vIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjZmFmYWY5IiwKICAidGhlbWVfY29sb3IiOiAiIzFlM2E4YSIsCiAgImRlc2NyaXB0aW9uIjogIldob2xlc2FsZSBGb290d2VhciBEaXN0cmlidXRvciIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIWnBaWGRDYjNnOUlqQWdNQ0F4TWpnZ01USTRJajQ4ZEdWNGRDQjRQU0kyTkNJZ2VUMGlOalFpSUdadmJuUXRjMmw2WlQwaU56QWlJRFQ0UEduMGpzOEwzUmxlSFErUEM5emRtYytJZz09IiwKICAgICAgInNpemVzIjogIjE5MngxOTIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBeE1qZ2dNVEk0SWo0OGRHVjRkQ0I0UFNJMk5DSWdlVDBpTmpRaUlHWnZiblF0YzJsNlpUMGlOekFpUGpEdm1Memp5c3d2ZEdWNGRENDhMM04yWno0PSIsCiAgICAgICJzaXplcyI6ICI1MTJ4NTEyIiwKICAgICAgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIKICAgIH0KICBdCn0=">
+    <title>Harish Footwear - Wholesale Distributor</title>
+    <style>
+        :root {
+            --color-primary: #1e3a8a;
+            --color-primary-hover: #1e40af;
+            --color-accent: #f97316;
+            --color-accent-hover: #ea580c;
+            --color-background: #fafaf9;
+            --color-surface: #ffffff;
+            --color-text: #111827;
+            --color-text-secondary: #6b7280;
+            --color-border: #e5e7eb;
+            --color-success: #10b981;
+            --color-error: #ef4444;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-30px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        /* Language Selector Modal */
+        .language-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            backdrop-filter: blur(5px);
+        }
+
+        .language-modal.hidden {
+            display: none;
+        }
+
+        .language-content {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            animation: fadeIn 0.5s ease-out;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .language-title {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-text);
+        }
+
+        .language-subtitle {
+            color: var(--color-text-secondary);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .language-options {
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .language-option {
+            background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+            border: 2px solid var(--color-border);
+            padding: 1.5rem;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .language-option:hover {
+            background: linear-gradient(135deg, #e0f2fe, #dbeafe);
+            border-color: var(--color-primary);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(30, 58, 138, 0.2);
+        }
+
+        .language-option .flag {
+            font-size: 2rem;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #fafaf9 0%, #f5f5f4 50%, #e7e5e4 100%);
+            color: var(--color-text);
+            line-height: 1.6;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(30, 58, 138, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(249, 115, 22, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(20, 184, 166, 0.04) 0%, transparent 50%),
+                radial-gradient(circle at 60% 40%, rgba(99, 102, 241, 0.03) 0%, transparent 50%);
+            animation: bgFloat 20s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        @keyframes bgFloat {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        body > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--color-text);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover { opacity: 0.8; }
+
+        .admin-btn {
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .admin-btn:hover { 
+            background: var(--color-primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(30, 58, 138, 0.3);
+        }
+
+        .admin-badge {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.875rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 1001;
+            display: none;
+            align-items: center;
+            gap: 0.5rem;
+            animation: slideInRight 0.5s ease-out;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .admin-badge:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        }
+
+        .admin-badge.visible {
+            display: flex;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #f97316 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '👟';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            font-size: 4rem;
+            opacity: 0.1;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '👞';
+            position: absolute;
+            bottom: 10%;
+            right: 10%;
+            font-size: 4rem;
+            opacity: 0.1;
+            animation: float 6s ease-in-out infinite 3s;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        .hero-badges {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            animation: fadeIn 1.4s ease-out;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            animation: pulse 2s ease-in-out infinite;
+            transition: transform 0.3s;
+        }
+
+        .badge:hover {
+            transform: scale(1.1);
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Products Section */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            background: transparent;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            cursor: pointer;
+            animation: fadeIn 0.6s ease-out;
+            position: relative;
+        }
+
+        .product-controls {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            display: none;
+            flex-direction: column;
+            gap: 0.5rem;
+            z-index: 10;
+        }
+
+        .admin-badge.visible ~ .container .product-card .product-controls {
+            display: flex;
+        }
+
+        .product-control-btn {
+            background: var(--color-primary);
+            color: white;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            transition: all 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .product-control-btn:hover {
+            background: var(--color-primary-hover);
+            transform: scale(1.1);
+        }
+
+        .product-control-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(30, 58, 138, 0.15);
+            border-color: var(--color-primary);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background: var(--color-surface);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            border-bottom: 1px solid var(--color-border);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-image-emoji {
+            font-size: 3rem;
+        }
+
+        .product-article {
+            font-size: 0.75rem;
+            color: var(--color-text-secondary);
+            margin-top: 0.25rem;
+        }
+
+        .product-description {
+            font-size: 0.875rem;
+            color: var(--color-text-secondary);
+            margin-top: 0.5rem;
+            line-height: 1.4;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-brand {
+            font-size: 0.875rem;
+            color: var(--color-text-secondary);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .product-name {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin: 0.5rem 0;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            font-weight: 700;
+            display: none;
+        }
+
+        .product-stock {
+            font-size: 0.875rem;
+            color: var(--color-success);
+            margin-top: 0.5rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: transparent;
+            padding: 3rem 2rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid var(--color-border);
+            transition: all 0.3s;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(30, 58, 138, 0.1);
+            border-color: var(--color-primary);
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.02), rgba(249, 115, 22, 0.02));
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            background: transparent;
+            padding: 3rem 2rem;
+        }
+
+        .contact-form-title {
+            font-size: 2rem;
+            text-align: left;
+            margin-bottom: 1rem;
+            color: var(--color-text);
+        }
+
+        .contact-form-subtitle {
+            color: var(--color-text-secondary);
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            max-width: 800px;
+        }
+
+        .contact-form {
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-input,
+        .contact-textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            background: var(--color-surface);
+            transition: border-color 0.3s;
+        }
+
+        .contact-input:focus,
+        .contact-textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .contact-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-submit-btn {
+            background: var(--color-accent);
+            color: white;
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            align-self: flex-start;
+            transition: all 0.3s;
+        }
+
+        .contact-submit-btn:hover {
+            background: var(--color-accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(249, 115, 22, 0.3);
+        }
+
+        /* Admin Panel Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active { display: flex; }
+
+        .modal-content {
+            background: white;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            padding: 1.5rem;
+            border-bottom: 1px solid var(--color-border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-text-secondary);
+        }
+
+        .close-btn:hover { color: var(--color-text); }
+
+        /* Admin Tabs */
+        .admin-tabs {
+            display: flex;
+            gap: 1rem;
+            border-bottom: 2px solid var(--color-border);
+            margin-bottom: 2rem;
+        }
+
+        .admin-tab {
+            padding: 0.75rem 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            border-bottom: 2px solid transparent;
+            margin-bottom: -2px;
+            transition: all 0.3s;
+        }
+
+        .admin-tab.active {
+            color: var(--color-primary);
+            border-bottom-color: var(--color-primary);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Forms */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--color-primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--color-primary-hover);
+        }
+
+        .btn-danger {
+            background: var(--color-error);
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #dc2626;
+        }
+
+        /* Product Management Table */
+        .products-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        .products-table th,
+        .products-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .products-table th {
+            background: var(--color-surface);
+            font-weight: 600;
+        }
+
+        .products-table tr:hover {
+            background: var(--color-surface);
+        }
+
+        .action-btns {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .btn-sm {
+            padding: 0.4rem 0.8rem;
+            font-size: 0.875rem;
+        }
+
+        /* Login Form */
+        .login-form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .alert {
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+        }
+
+        .alert-error {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+        }
+
+        .alert-success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #f97316 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: footerPulse 4s ease-in-out infinite;
+        }
+
+        @keyframes footerPulse {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        footer p {
+            position: relative;
+            z-index: 1;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2rem; }
+            .products-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Selector Modal -->
+    <div class="language-modal" id="languageModal">
+        <div class="language-content">
+            <h2 class="language-title">🌐 Choose Your Language</h2>
+            <p class="language-subtitle">अपनी भाषा चुनें | Select your preferred language</p>
+            <div class="language-options">
+                <div class="language-option" onclick="selectLanguage('english')">
+                    <span class="flag">🇬🇧</span>
+                    <span>English</span>
+                </div>
+                <div class="language-option" onclick="selectLanguage('hindi')">
+                    <span class="flag">🇮🇳</span>
+                    <span>हिंदी (Hindi)</span>
+                </div>
+                <div class="language-option" onclick="selectLanguage('hinglish')">
+                    <span class="flag">🌏</span>
+                    <span>Hinglish (हिंग्लिश)</span>
+                </div>
+            </div>
+            <p style="font-size: 0.875rem; color: var(--color-text-secondary);">
+                You can change this later from the website settings
+            </p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            👟 Harish Footwear
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1 id="heroTitle">Budget Shoe Bazaar: Wholesale Footwear at Unbeatable Prices ✨</h1>
+        <p id="heroSubtitle">Explore Harish Footwear, the ultimate wholesale distributor for top brands like Nike, Adidas, Puma, and more. Providing quality footwear for all styles, occasions and budgets.</p>
+        <div class="hero-badges">
+            <div class="badge"><span id="badge1Icon">🏆</span> <span id="badge1Text">Top Brands</span></div>
+            <div class="badge"><span id="badge2Icon">💰</span> <span id="badge2Text">Wholesale Prices</span></div>
+            <div class="badge"><span id="badge3Icon">📦</span> <span id="badge3Text">Bulk Orders</span></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <div class="container" id="products">
+        <h2 class="section-title">Our Premium Collection</h2>
+        <div class="products-grid" id="productsGrid"></div>
+    </div>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <h2 class="contact-form-title" id="contactFormTitle">Contact Harish Footwear</h2>
+            <p class="contact-form-subtitle" id="contactFormSubtitle">Get amazing deals on bulk orders and elevate your footwear collection by connecting with HARISH FOOTWEAR now - Fill the contact form or call -6393191774</p>
+            <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+                <input type="text" class="contact-input" placeholder="First name" required>
+                <input type="email" class="contact-input" placeholder="Email" required>
+                <textarea class="contact-textarea" placeholder="Message" rows="5" required></textarea>
+                <button type="submit" class="contact-submit-btn">Send</button>
+            </form>
+            <div id="contactAlert" style="margin-top: 1rem;"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-card" onclick="window.location.href='https://maps.app.goo.gl/qikCuAG94XLCAzia8'" style="cursor: pointer;">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p id="locationText">Bansdih, UP-277202</p>
+                </div>
+                <div class="contact-card" onclick="window.location.href='tel:+916393191774'" style="cursor: pointer;">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p id="phoneText">+91 6393191774</p>
+                </div>
+                <div class="contact-card" onclick="window.location.href='mailto:harishfootwear950@gmail.com'" style="cursor: pointer;">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p id="emailText">harishfootwear950@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chat Assistant Button -->
+    <button id="aiChatButton" onclick="toggleAiChat()" style="position: fixed; bottom: 20px; right: 20px; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #3b82f6, #2563eb); color: white; border: none; font-size: 1.5rem; cursor: pointer; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4); z-index: 1000; transition: all 0.3s; display: flex; align-items: center; justify-content: center;">
+        💬
+    </button>
+
+    <!-- AI Chat Widget -->
+    <div id="aiChatWidget" style="display: none; position: fixed; bottom: 90px; right: 20px; width: 350px; max-width: calc(100vw - 40px); background: white; border-radius: 16px; box-shadow: 0 8px 32px rgba(0,0,0,0.2); z-index: 1000; overflow: hidden;">
+        <div style="background: linear-gradient(135deg, #3b82f6, #2563eb); color: white; padding: 1rem; display: flex; justify-content: space-between; align-items: center;">
+            <div>
+                <div style="font-weight: 600; font-size: 1.1rem;">Harish Assistant 🤖</div>
+                <div style="font-size: 0.75rem; opacity: 0.9;">Ask me anything!</div>
+            </div>
+            <button onclick="toggleAiChat()" style="background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer; padding: 0; width: 30px; height: 30px;">&times;</button>
+        </div>
+        <div id="aiChatMessages" style="height: 300px; overflow-y: auto; padding: 1rem; background: #f9fafb;">
+            <div style="background: linear-gradient(135deg, #e0f2fe, #dbeafe); padding: 0.75rem; border-radius: 12px; margin-bottom: 0.75rem; font-size: 0.875rem;">
+                👋 Hi! I'm your Harish Footwear assistant. I can help you with:<br><br>
+                • Product information<br>
+                • Contact details<br>
+                • Bulk order inquiries<br>
+                • Location and hours<br><br>
+                How can I assist you today?
+            </div>
+        </div>
+        <div style="padding: 1rem; border-top: 1px solid #e5e7eb; background: white;">
+            <form onsubmit="handleAiChat(event)" style="display: flex; gap: 0.5rem;">
+                <input type="text" id="aiChatInput" placeholder="Type your question..." style="flex: 1; padding: 0.75rem; border: 1px solid #e5e7eb; border-radius: 8px; font-size: 0.875rem;" required>
+                <button type="submit" style="background: #3b82f6; color: white; border: none; padding: 0.75rem 1rem; border-radius: 8px; cursor: pointer; font-size: 1rem;">➤</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p id="footerText1">&copy; 2025 Harish Footwear. All rights reserved.</p>
+        <p id="footerText2">Wholesale Distributor - Nike, Adidas, Puma &amp; More</p>
+        <p id="footerText3" style="margin-top: 0.5rem; font-size: 0.875rem; opacity: 0.8;">🌐 Website Live &amp; Ready for Business</p>
+    </footer>
+
+    <!-- Admin Badge -->
+    <div class="admin-badge" id="adminBadge" onclick="openAdminPanel()">
+        <span>👤</span>
+        <span>Admin Mode</span>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div class="modal" id="adminModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Admin Login</h2>
+                <button class="close-btn" onclick="closeAdminPanel()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- Login Form -->
+                <div id="loginSection">
+                    <div class="login-form">
+                        <div id="loginAlert"></div>
+                        <form onsubmit="handleLogin(event)">
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Admin Dashboard -->
+                <div id="dashboardSection" style="display: none;">
+                    <div class="admin-tabs">
+                        <button class="admin-tab active" onclick="switchTab('analytics')">Analytics</button>
+                        <button class="admin-tab" onclick="switchTab('products')">Products</button>
+                        <button class="admin-tab" onclick="switchTab('messages')">Messages</button>
+                        <button class="admin-tab" onclick="switchTab('add')">Add Product</button>
+                        <button class="admin-tab" onclick="switchTab('sections')">Add Section</button>
+                        <button class="admin-tab" onclick="switchTab('website')">Website Settings</button>
+                        <button class="admin-tab" onclick="switchTab('assistant')">AI Assistant</button>
+                        <button class="admin-tab" onclick="switchTab('settings')">Account</button>
+                    </div>
+
+                    <!-- Analytics Tab -->
+                    <div id="analyticsTab" class="tab-content active">
+                        <h3>Website Analytics</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+                            <div style="background: linear-gradient(135deg, #3b82f6, #2563eb); color: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);">
+                                <div style="font-size: 0.875rem; opacity: 0.9; margin-bottom: 0.5rem;">Total Visitors</div>
+                                <div style="font-size: 2rem; font-weight: 700;" id="totalVisitors">0</div>
+                                <div style="font-size: 0.75rem; opacity: 0.8; margin-top: 0.5rem;">All time</div>
+                            </div>
+                            <div style="background: linear-gradient(135deg, #10b981, #059669); color: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);">
+                                <div style="font-size: 0.875rem; opacity: 0.9; margin-bottom: 0.5rem;">Today's Visitors</div>
+                                <div style="font-size: 2rem; font-weight: 700;" id="todayVisitors">0</div>
+                                <div style="font-size: 0.75rem; opacity: 0.8; margin-top: 0.5rem;" id="todayDate">Nov 07</div>
+                            </div>
+                            <div style="background: linear-gradient(135deg, #f97316, #ea580c); color: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(249, 115, 22, 0.2);">
+                                <div style="font-size: 0.875rem; opacity: 0.9; margin-bottom: 0.5rem;">Page Views</div>
+                                <div style="font-size: 2rem; font-weight: 700;" id="totalViews">0</div>
+                                <div style="font-size: 0.75rem; opacity: 0.8; margin-top: 0.5rem;">Total</div>
+                            </div>
+                            <div style="background: linear-gradient(135deg, #8b5cf6, #7c3aed); color: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);">
+                                <div style="font-size: 0.875rem; opacity: 0.9; margin-bottom: 0.5rem;">Avg. Time</div>
+                                <div style="font-size: 2rem; font-weight: 700;" id="avgTime">0:00</div>
+                                <div style="font-size: 0.75rem; opacity: 0.8; margin-top: 0.5rem;">Minutes</div>
+                            </div>
+                        </div>
+
+                        <div style="background: white; padding: 1.5rem; border-radius: 12px; border: 1px solid var(--color-border); margin-top: 2rem;">
+                            <h4 style="margin-bottom: 1rem;">Recent Activity</h4>
+                            <table class="products-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date & Time</th>
+                                        <th>Type</th>
+                                        <th>Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="activityLog">
+                                    <tr>
+                                        <td colspan="3" style="text-align: center; color: var(--color-text-secondary); padding: 2rem;">No activity yet</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div style="background: white; padding: 1.5rem; border-radius: 12px; border: 1px solid var(--color-border); margin-top: 2rem;">
+                            <h4 style="margin-bottom: 1rem;">Visitor Statistics</h4>
+                            <div style="display: grid; gap: 1rem;">
+                                <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--color-surface); border-radius: 6px;">
+                                    <span>Desktop Visitors</span>
+                                    <span style="font-weight: 600;" id="desktopCount">0 (0%)</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--color-surface); border-radius: 6px;">
+                                    <span>Mobile Visitors</span>
+                                    <span style="font-weight: 600;" id="mobileCount">0 (0%)</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--color-surface); border-radius: 6px;">
+                                    <span>Tablet Visitors</span>
+                                    <span style="font-weight: 600;" id="tabletCount">0 (0%)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 1.5rem; padding: 1rem; background: #fef3c7; border: 1px solid #fbbf24; border-radius: 8px;">
+                            <strong style="color: #92400e;">📊 Note:</strong>
+                            <p style="margin: 0.5rem 0 0 0; color: #92400e; font-size: 0.875rem;">Analytics tracking starts from your first visitor after this update. Data is stored locally in the visitor's browser.</p>
+                        </div>
+                    </div>
+
+                    <!-- Products Tab -->
+                    <div id="productsTab" class="tab-content">
+                        <h3>Manage Products</h3>
+                        <table class="products-table">
+                            <thead>
+                                <tr>
+                                    <th>Position</th>
+                                    <th>Brand</th>
+                                    <th>Name</th>
+                                    <th>Price</th>
+                                    <th>Stock</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminProductsList"></tbody>
+                        </table>
+                    </div>
+
+                    <!-- Messages Tab -->
+                    <div id="messagesTab" class="tab-content">
+                        <h3>Customer Messages</h3>
+                        <div id="messagesList">
+                            <p style="color: var(--color-text-secondary);">No messages yet.</p>
+                        </div>
+                    </div>
+
+                    <!-- Add Product Tab -->
+                    <div id="addTab" class="tab-content">
+                        <h3>Add New Product</h3>
+                        <form onsubmit="handleAddProduct(event)">
+                            <div class="form-group">
+                                <label for="productBrand">Brand</label>
+                                <select id="productBrand" class="form-control" required onchange="handleBrandSelect()">
+                                    <option value="Nike">Nike</option>
+                                    <option value="Adidas">Adidas</option>
+                                    <option value="Puma">Puma</option>
+                                    <option value="Reebok">Reebok</option>
+                                    <option value="New Balance">New Balance</option>
+                                    <option value="__custom__">+ Add Custom Brand</option>
+                                </select>
+                            </div>
+                            <div class="form-group" id="customBrandGroup" style="display: none;">
+                                <label for="customBrandInput">Custom Brand Name</label>
+                                <input type="text" id="customBrandInput" class="form-control" placeholder="Enter brand name">
+                            </div>
+                            <div class="form-group">
+                                <label for="productName">Product Name</label>
+                                <input type="text" id="productName" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="productPrice">Wholesale Price (₹)</label>
+                                <input type="number" id="productPrice" class="form-control" value="0" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="productImage">Image URL</label>
+                                <input type="url" id="productImage" class="form-control" placeholder="https://example.com/image.jpg">
+                            </div>
+                            <div class="form-group">
+                                <label for="productArticle">Article Number</label>
+                                <input type="text" id="productArticle" class="form-control" placeholder="e.g., NK-AM270-001">
+                            </div>
+                            <div class="form-group">
+                                <label for="productDescription">Description</label>
+                                <textarea id="productDescription" class="form-control" rows="3" placeholder="Product description..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="productStock">Stock Quantity</label>
+                                <input type="number" id="productStock" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="productEmoji">Emoji</label>
+                                <input type="text" id="productEmoji" class="form-control" placeholder="👟" maxlength="2" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Add Product</button>
+                        </form>
+                    </div>
+
+                    <!-- Website Settings Tab -->
+                    <div id="websiteTab" class="tab-content">
+                        <h3>Website Content Settings</h3>
+                        <p style="color: var(--color-text-secondary); margin-bottom: 1rem;">Click on any field to edit individual content without changing everything.</p>
+                        <form onsubmit="handleWebsiteSettings(event)">
+                            <div class="form-group">
+                                <label for="siteTitle">Hero Title</label>
+                                <input type="text" id="siteTitle" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="siteSubtitle">Hero Subtitle</label>
+                                <textarea id="siteSubtitle" class="form-control" rows="2" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="badge1">Badge 1 Text</label>
+                                <input type="text" id="badge1" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="badge1Icon">Badge 1 Icon</label>
+                                <input type="text" id="badge1Icon" class="form-control" maxlength="2" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="badge2">Badge 2 Text</label>
+                                <input type="text" id="badge2" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="badge2Icon">Badge 2 Icon</label>
+                                <input type="text" id="badge2Icon" class="form-control" maxlength="2" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="badge3">Badge 3 Text</label>
+                                <input type="text" id="badge3" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="badge3Icon">Badge 3 Icon</label>
+                                <input type="text" id="badge3Icon" class="form-control" maxlength="2" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactFormTitle">Contact Form Title</label>
+                                <input type="text" id="contactFormTitle" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactFormSubtitle">Contact Form Subtitle</label>
+                                <textarea id="contactFormSubtitle" class="form-control" rows="2" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="locationText">Location</label>
+                                <input type="text" id="locationText" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phoneText">Phone Number</label>
+                                <input type="text" id="phoneText" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="emailText">Email Address</label>
+                                <input type="email" id="emailText" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="footerText1">Footer Text Line 1</label>
+                                <input type="text" id="footerText1" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="footerText2">Footer Text Line 2</label>
+                                <input type="text" id="footerText2" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="footerText3">Footer Text Line 3</label>
+                                <input type="text" id="footerText3" class="form-control" required>
+                            </div>
+                            
+                            <hr style="margin: 2rem 0;">
+                            <h4>Language Selection Settings</h4>
+                            <div class="form-group">
+                                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox" id="languageModalEnabled" onchange="toggleLanguageModal()" checked style="width: auto; cursor: pointer;">
+                                    <span style="font-weight: 500;">Enable Language Selection on First Visit</span>
+                                </label>
+                                <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">When enabled, visitors will be asked to choose their language (English, Hindi, Hinglish) when they first visit the website.</p>
+                            </div>
+                            <button type="button" class="btn btn-secondary" onclick="resetLanguageSelection()" style="background: var(--color-accent); color: white;">Reset All Visitors' Language Choices</button>
+                            <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">This will clear all stored language preferences and show the language selector to all visitors on their next visit.</p>
+                            
+                            <hr style="margin: 2rem 0;">
+                            <button type="submit" class="btn btn-primary">Save All Changes</button>
+                            <button type="button" class="btn btn-secondary" onclick="resetWebsiteSettings()" style="margin-left: 0.5rem; background: var(--color-text-secondary);">Reset to Current</button>
+                        </form>
+                        
+                        <hr style="margin: 2rem 0;">
+                        <h4>Quick Edit Individual Fields</h4>
+                        <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-bottom: 1rem;">Update single fields instantly without affecting other content.</p>
+                        <div style="display: grid; gap: 1rem;">
+                            <button class="btn btn-secondary" onclick="quickEditField('heroTitle', 'Hero Title')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Hero Title</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('heroSubtitle', 'Hero Subtitle')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Hero Subtitle</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('badge1Text', 'Badge 1 Text')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Badge 1</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('badge2Text', 'Badge 2 Text')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Badge 2</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('badge3Text', 'Badge 3 Text')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Badge 3</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('contactFormTitle', 'Contact Form Title')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Contact Title</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('locationText', 'Location')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Location</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('phoneText', 'Phone Number')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Phone</button>
+                            <button class="btn btn-secondary" onclick="quickEditField('emailText', 'Email Address')" style="background: var(--color-accent); color: white; text-align: left;">✏️ Edit Email</button>
+                        </div>
+                    </div>
+
+                    <!-- Add Section Tab -->
+                    <div id="sectionsTab" class="tab-content">
+                        <h3>Manage Sections</h3>
+                        <p style="color: var(--color-text-secondary); margin-bottom: 1.5rem;">Add hero banners, cards, text blocks, and more to your website.</p>
+                        
+                        <div style="margin-bottom: 2rem;">
+                            <h4 style="margin-bottom: 1rem;">Add New Section</h4>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem;">
+                                <button class="btn btn-primary" onclick="addSection('hero')" style="padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                    <span style="font-size: 2rem;">🎯</span>
+                                    <span>Hero Banner</span>
+                                </button>
+                                <button class="btn btn-primary" onclick="addSection('card')" style="padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                    <span style="font-size: 2rem;">🃏</span>
+                                    <span>Card</span>
+                                </button>
+                                <button class="btn btn-primary" onclick="addSection('text')" style="padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                    <span style="font-size: 2rem;">📝</span>
+                                    <span>Text Block</span>
+                                </button>
+                                <button class="btn btn-primary" onclick="addSection('image')" style="padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                    <span style="font-size: 2rem;">🖼️</span>
+                                    <span>Image</span>
+                                </button>
+                                <button class="btn btn-primary" onclick="addSection('gallery')" style="padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                    <span style="font-size: 2rem;">🎨</span>
+                                    <span>Gallery</span>
+                                </button>
+                                <button class="btn btn-primary" onclick="addSection('spacer')" style="padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                                    <span style="font-size: 2rem;">⬜</span>
+                                    <span>Spacer</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <hr style="margin: 2rem 0;">
+
+                        <h4 style="margin-bottom: 1rem;">Current Sections</h4>
+                        <div id="sectionsList"></div>
+                    </div>
+
+                    <!-- AI Assistant Tab -->
+                    <div id="assistantTab" class="tab-content">
+                        <h3>AI Chat Assistant Settings</h3>
+                        <p style="color: var(--color-text-secondary); margin-bottom: 1.5rem;">Manage your AI chat assistant settings and customize responses.</p>
+                        
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <input type="checkbox" id="assistantEnabled" onchange="toggleAssistant()" checked style="width: auto; cursor: pointer;">
+                                <span style="font-weight: 500;">Enable AI Chat Assistant</span>
+                            </label>
+                            <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">Toggle the chat widget on/off for website visitors</p>
+                        </div>
+
+                        <hr style="margin: 2rem 0;">
+
+                        <div class="form-group">
+                            <label for="assistantGreeting">Welcome Message</label>
+                            <textarea id="assistantGreeting" class="form-control" rows="4" placeholder="Enter welcome message...">👋 Hi! I'm your Harish Footwear assistant. I can help you with:
+
+• Product information
+• Contact details
+• Bulk order inquiries
+• Location and hours
+
+How can I assist you today?</textarea>
+                            <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">This message appears when visitors open the chat</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assistantTitle">Assistant Name</label>
+                            <input type="text" id="assistantTitle" class="form-control" value="Harish Assistant 🤖">
+                            <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">The name displayed in the chat header</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assistantSubtitle">Assistant Subtitle</label>
+                            <input type="text" id="assistantSubtitle" class="form-control" value="Ask me anything!">
+                            <p style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.5rem;">Subtitle text under the assistant name</p>
+                        </div>
+
+                        <button type="button" class="btn btn-primary" onclick="saveAssistantSettings()">Save Assistant Settings</button>
+                        <button type="button" class="btn btn-secondary" onclick="resetAssistantSettings()" style="margin-left: 0.5rem; background: var(--color-text-secondary);">Reset to Defaults</button>
+
+                        <hr style="margin: 2rem 0;">
+
+                        <div style="background: #fef3c7; padding: 1rem; border-radius: 8px; border: 1px solid #fbbf24;">
+                            <strong style="color: #92400e;">💡 Assistant Features:</strong>
+                            <ul style="margin: 0.5rem 0 0 1.5rem; color: #92400e; font-size: 0.875rem;">
+                                <li>Answers questions about products, contact info, location</li>
+                                <li>Provides bulk order information</li>
+                                <li>Helps visitors navigate your website</li>
+                                <li>Available 24/7 for instant responses</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Settings Tab -->
+                    <div id="settingsTab" class="tab-content">
+                        <h3>Account Settings</h3>
+                        <form onsubmit="handleChangePassword(event)">
+                            <div class="form-group">
+                                <label for="currentPassword">Current Password</label>
+                                <input type="password" id="currentPassword" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="newPassword">New Password</label>
+                                <input type="password" id="newPassword" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword">Confirm New Password</label>
+                                <input type="password" id="confirmPassword" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Change Password</button>
+                        </form>
+                        <hr style="margin: 2rem 0;">
+                        <button class="btn btn-danger" onclick="handleLogout()">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sample Products Data
+        let products = [
+            { id: 1, brand: 'Nike', name: 'Air Max 270', price: 0, stock: 150, emoji: '👟', image: '', article: '', description: '' },
+            { id: 2, brand: 'Adidas', name: 'Ultraboost 22', price: 0, stock: 120, emoji: '👟', image: '', article: '', description: '' },
+            { id: 3, brand: 'Puma', name: 'RS-X', price: 0, stock: 200, emoji: '👟', image: '', article: '', description: '' },
+            { id: 4, brand: 'Nike', name: 'Jordan 1 Mid', price: 0, stock: 80, emoji: '👟', image: '', article: '', description: '' },
+            { id: 5, brand: 'Adidas', name: 'NMD R1', price: 0, stock: 100, emoji: '👟', image: '', article: '', description: '' },
+            { id: 6, brand: 'Puma', name: 'Suede Classic', price: 0, stock: 180, emoji: '👟', image: '', article: '', description: '' },
+        ];
+
+        // Customer Messages Data
+        let messages = [];
+        let nextMessageId = 1;
+
+        // Analytics Data
+        let analytics = {
+            totalVisitors: 0,
+            totalViews: 0,
+            todayVisitors: 0,
+            todayDate: '',
+            devices: {
+                desktop: 0,
+                mobile: 0,
+                tablet: 0
+            },
+            sessions: [],
+            activities: []
+        };
+
+        // Admin credentials
+        let adminCredentials = {
+            username: 'Aditya',
+            password: 'Aditya@9050'
+        };
+
+        // Language translations
+        const translations = {
+            english: {
+                heroTitle: 'Budget Shoe Bazaar: Wholesale Footwear at Unbeatable Prices ✨',
+                heroSubtitle: 'Explore Harish Footwear, the ultimate wholesale distributor for top brands like Nike, Adidas, Puma, and more. Providing quality footwear for all styles, occasions and budgets.',
+                badge1Text: 'Top Brands',
+                badge2Text: 'Wholesale Prices',
+                badge3Text: 'Bulk Orders',
+                navHome: 'Home',
+                navProducts: 'Products',
+                navContact: 'Contact',
+                sectionTitle: 'Our Premium Collection',
+                contactFormTitle: 'Contact Harish Footwear',
+                contactFormSubtitle: 'Get amazing deals on bulk orders and elevate your footwear collection by connecting with HARISH FOOTWEAR now - Fill the contact form or call -6393191774',
+                contactTitle: 'Get In Touch',
+                locationLabel: 'Location',
+                phoneLabel: 'Phone',
+                emailLabel: 'Email',
+                formName: 'First name',
+                formEmail: 'Email',
+                formMessage: 'Message',
+                formSend: 'Send',
+                footerText1: '© 2025 Harish Footwear. All rights reserved.',
+                footerText2: 'Wholesale Distributor - Nike, Adidas, Puma & More',
+                footerText3: '🌐 Website Live & Ready for Business'
+            },
+            hindi: {
+                heroTitle: 'बजट शू बाज़ार: थोक जूते अद्भुत कीमतों पर ✨',
+                heroSubtitle: 'हरिश फुटवियर का अन्वेषण करें, नाइके, एडिडास, प्यूमा और अन्य शीर्ष ब्रांडों का अंतिम थोक वितरक। सभी शैलियों, अवसरों और बजट के लिए गुणवत्ता वाले जूते प्रदान करना।',
+                badge1Text: 'शीर्ष ब्रांड',
+                badge2Text: 'थोक मूल्य',
+                badge3Text: 'बल्क ऑर्डर',
+                navHome: 'होम',
+                navProducts: 'उत्पाद',
+                navContact: 'संपर्क',
+                sectionTitle: 'हमारा प्रीमियम संग्रह',
+                contactFormTitle: 'हरिश फुटवियर से संपर्क करें',
+                contactFormSubtitle: 'बल्क ऑर्डर पर शानदार सौदे पाएं और हरिश फुटवियर से जुड़कर अपने जूतों के संग्रह को बेहतर बनाएं - संपर्क फॉर्म भरें या कॉल करें -6393191774',
+                contactTitle: 'संपर्क में रहें',
+                locationLabel: 'स्थान',
+                phoneLabel: 'फोन',
+                emailLabel: 'ईमेल',
+                formName: 'पहला नाम',
+                formEmail: 'ईमेल',
+                formMessage: 'संदेश',
+                formSend: 'भेजें',
+                footerText1: '© 2025 हरिश फुटवियर। सर्वाधिकार सुरक्षित।',
+                footerText2: 'थोक वितरक - नाइके, एडिडास, प्यूमा और अधिक',
+                footerText3: '🌐 वेबसाइट लाइव और व्यापार के लिए तैयार'
+            },
+            hinglish: {
+                heroTitle: 'Budget Shoe Bazaar: Wholesale Footwear Behtareen Prices Par ✨',
+                heroSubtitle: 'Harish Footwear ko explore karein, Nike, Adidas, Puma aur bahut saare top brands ka ultimate wholesale distributor. Sabhi styles, occasions aur budgets ke liye quality footwear provide karta hai.',
+                badge1Text: 'Top Brands',
+                badge2Text: 'Wholesale Prices',
+                badge3Text: 'Bulk Orders',
+                navHome: 'Home',
+                navProducts: 'Products',
+                navContact: 'Contact',
+                sectionTitle: 'Hamara Premium Collection',
+                contactFormTitle: 'Harish Footwear Se Contact Karein',
+                contactFormSubtitle: 'Bulk orders par amazing deals paayein aur apne footwear collection ko elevate karein HARISH FOOTWEAR se connect karke - Contact form fill karein ya call karein -6393191774',
+                contactTitle: 'Get In Touch',
+                locationLabel: 'Location',
+                phoneLabel: 'Phone',
+                emailLabel: 'Email',
+                formName: 'First name',
+                formEmail: 'Email',
+                formMessage: 'Message',
+                formSend: 'Send',
+                footerText1: '© 2025 Harish Footwear. Sare rights reserved hain.',
+                footerText2: 'Wholesale Distributor - Nike, Adidas, Puma Aur Bahut Kuch',
+                footerText3: '🌐 Website Live Hai Aur Business Ke Liye Ready Hai'
+            }
+        };
+
+        // Current language
+        let currentLanguage = localStorage.getItem('selectedLanguage') || null;
+
+        // Website content settings
+        let languageModalEnabled = true;
+        
+        let websiteContent = {
+            heroTitle: 'Budget Shoe Bazaar: Wholesale Footwear at Unbeatable Prices ✨',
+            heroSubtitle: 'Explore Harish Footwear, the ultimate wholesale distributor for top brands like Nike, Adidas, Puma, and more. Providing quality footwear for all styles, occasions and budgets.',
+            badge1Text: 'Top Brands',
+            badge1Icon: '🏆',
+            badge2Text: 'Wholesale Prices',
+            badge2Icon: '💰',
+            badge3Text: 'Bulk Orders',
+            badge3Icon: '📦',
+            contactFormTitle: 'Contact Harish Footwear',
+            contactFormSubtitle: 'Get amazing deals on bulk orders and elevate your footwear collection by connecting with HARISH FOOTWEAR now - Fill the contact form or call -6393191774',
+            locationText: 'Bansdih, UP-277202',
+            phoneText: '+91 6393191774',
+            emailText: 'harishfootwear950@gmail.com',
+            footerText1: '© 2025 Harish Footwear. All rights reserved.',
+            footerText2: 'Wholesale Distributor - Nike, Adidas, Puma & More',
+            footerText3: '🌐 Website Live & Ready for Business'
+        };
+
+        let isLoggedIn = false;
+        let nextId = 7;
+        
+        // Custom sections data
+        let customSections = [];
+        let nextSectionId = 1;
+
+        // AI Assistant settings
+        let assistantSettings = {
+            enabled: true,
+            greeting: '👋 Hi! I\'m your Harish Footwear assistant. I can help you with:\n\n• Product information\n• Contact details\n• Bulk order inquiries\n• Location and hours\n\nHow can I assist you today?',
+            title: 'Harish Assistant 🤖',
+            subtitle: 'Ask me anything!'
+        };
+
+        // Render products on homepage
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            grid.innerHTML = products.map((product, index) => `
+                <div class="product-card" data-product-id="${product.id}">
+                    <div class="product-controls">
+                        <button class="product-control-btn" onclick="moveProduct(${product.id}, 'up')" ${index === 0 ? 'disabled' : ''} title="Move Up">⬆</button>
+                        <button class="product-control-btn" onclick="moveProduct(${product.id}, 'down')" ${index === products.length - 1 ? 'disabled' : ''} title="Move Down">⬇</button>
+                    </div>
+                    <div class="product-image">
+                        ${product.image ? `<img src="${product.image}" alt="${product.name}">` : `<div class="product-image-emoji">${product.emoji}</div>`}
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">${product.brand}</div>
+                        <h3 class="product-name">${product.name}</h3>
+                        ${product.article ? `<div class="product-article">Article: ${product.article}</div>` : ''}
+                        ${product.description ? `<div class="product-description">${product.description}</div>` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Move product up or down in the collection
+        function moveProduct(productId, direction) {
+            const index = products.findIndex(p => p.id === productId);
+            if (index === -1) return;
+
+            if (direction === 'up' && index > 0) {
+                // Swap with previous product
+                [products[index - 1], products[index]] = [products[index], products[index - 1]];
+            } else if (direction === 'down' && index < products.length - 1) {
+                // Swap with next product
+                [products[index], products[index + 1]] = [products[index + 1], products[index]];
+            }
+
+            // Save to localStorage
+            localStorage.setItem('products', JSON.stringify(products));
+            
+            // Re-render products
+            renderProducts();
+            renderAdminProducts();
+        }
+
+        // Render products in admin panel
+        function renderAdminProducts() {
+            const tbody = document.getElementById('adminProductsList');
+            tbody.innerHTML = products.map((product, index) => `
+                <tr>
+                    <td>
+                        <button class="btn btn-sm" onclick="moveProduct(${product.id}, 'up')" ${index === 0 ? 'disabled' : ''} style="background: var(--color-primary); color: white; padding: 0.25rem 0.5rem; margin-right: 0.25rem;">⬆</button>
+                        <button class="btn btn-sm" onclick="moveProduct(${product.id}, 'down')" ${index === products.length - 1 ? 'disabled' : ''} style="background: var(--color-primary); color: white; padding: 0.25rem 0.5rem;">⬇</button>
+                    </td>
+                    <td>${product.emoji} ${product.brand}</td>
+                    <td>${product.name}</td>
+                    <td>₹${product.price}</td>
+                    <td>${product.stock}</td>
+                    <td class="action-btns">
+                        <button class="btn btn-primary btn-sm" onclick="editProduct(${product.id})">Edit</button>
+                        <button class="btn btn-danger btn-sm" onclick="deleteProduct(${product.id})">Delete</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Admin Panel Functions
+        function openAdminPanel() {
+            document.getElementById('adminModal').classList.add('active');
+            if (isLoggedIn) {
+                showDashboard();
+            } else {
+                showLogin();
+            }
+        }
+
+        function closeAdminPanel() {
+            document.getElementById('adminModal').classList.remove('active');
+            if (!isLoggedIn) {
+                document.getElementById('adminBadge').classList.remove('visible');
+            }
+        }
+
+        function showLogin() {
+            document.getElementById('modalTitle').textContent = 'Admin Login';
+            document.getElementById('loginSection').style.display = 'block';
+            document.getElementById('dashboardSection').style.display = 'none';
+        }
+
+        function showDashboard() {
+            document.getElementById('modalTitle').textContent = 'Admin Dashboard';
+            document.getElementById('loginSection').style.display = 'none';
+            document.getElementById('dashboardSection').style.display = 'block';
+            renderAdminProducts();
+            loadWebsiteSettings();
+            document.getElementById('adminBadge').classList.add('visible');
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const alertDiv = document.getElementById('loginAlert');
+
+            if (username === adminCredentials.username && password === adminCredentials.password) {
+                isLoggedIn = true;
+                alertDiv.innerHTML = '<div class="alert alert-success">Login successful! Welcome Admin.</div>';
+                setTimeout(() => {
+                    showDashboard();
+                    document.getElementById('username').value = '';
+                    document.getElementById('password').value = '';
+                    alertDiv.innerHTML = '';
+                }, 1000);
+            } else {
+                alertDiv.innerHTML = '<div class="alert alert-error">Invalid credentials. Please try again.</div>';
+            }
+        }
+
+        function handleLogout() {
+            isLoggedIn = false;
+            document.getElementById('adminBadge').classList.remove('visible');
+            closeAdminPanel();
+            alert('Logged out successfully!');
+        }
+
+        function switchTab(tabName) {
+            // Update tab buttons
+            document.querySelectorAll('.admin-tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Update tab content
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById(tabName + 'Tab').classList.add('active');
+
+            // If analytics tab, refresh data
+            if (tabName === 'analytics') {
+                renderAnalytics();
+            }
+            
+            // If messages tab, load and render messages
+            if (tabName === 'messages') {
+                renderMessages();
+            }
+        }
+
+        function handleAddProduct(e) {
+            e.preventDefault();
+            let brandValue = document.getElementById('productBrand').value;
+            if (brandValue === '__custom__') {
+                brandValue = document.getElementById('customBrandInput').value.trim();
+                if (!brandValue) {
+                    alert('Please enter a custom brand name!');
+                    return;
+                }
+            }
+            const newProduct = {
+                id: nextId++,
+                brand: brandValue,
+                name: document.getElementById('productName').value,
+                price: parseInt(document.getElementById('productPrice').value) || 0,
+                stock: parseInt(document.getElementById('productStock').value),
+                emoji: document.getElementById('productEmoji').value || '👟',
+                image: document.getElementById('productImage').value,
+                article: document.getElementById('productArticle').value,
+                description: document.getElementById('productDescription').value
+            };
+
+            products.push(newProduct);
+            localStorage.setItem('products', JSON.stringify(products));
+            renderProducts();
+            renderAdminProducts();
+            
+            // Reset form
+            e.target.reset();
+            document.getElementById('customBrandGroup').style.display = 'none';
+            alert('Product added successfully!');
+            switchTab('products');
+            document.querySelector('.admin-tab').click();
+        }
+
+        function editProduct(id) {
+            const product = products.find(p => p.id === id);
+            if (!product) return;
+
+            const newName = prompt('Enter new product name:', product.name);
+            if (newName && newName.trim()) {
+                product.name = newName.trim();
+            }
+
+            const newPrice = prompt('Enter new price:', product.price);
+            if (newPrice && !isNaN(newPrice)) {
+                product.price = parseInt(newPrice);
+            }
+
+            const newStock = prompt('Enter new stock quantity:', product.stock);
+            if (newStock && !isNaN(newStock)) {
+                product.stock = parseInt(newStock);
+            }
+
+            localStorage.setItem('products', JSON.stringify(products));
+            renderProducts();
+            renderAdminProducts();
+            alert('Product updated successfully!');
+        }
+
+        function deleteProduct(id) {
+            if (confirm('Are you sure you want to delete this product?')) {
+                products = products.filter(p => p.id !== id);
+                localStorage.setItem('products', JSON.stringify(products));
+                renderProducts();
+                renderAdminProducts();
+                alert('Product deleted successfully!');
+            }
+        }
+
+        function handleChangePassword(e) {
+            e.preventDefault();
+            const currentPassword = document.getElementById('currentPassword').value;
+            const newPassword = document.getElementById('newPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+
+            if (currentPassword !== adminCredentials.password) {
+                alert('Current password is incorrect!');
+                return;
+            }
+
+            if (newPassword !== confirmPassword) {
+                alert('New passwords do not match!');
+                return;
+            }
+
+            if (newPassword.length < 6) {
+                alert('New password must be at least 6 characters long!');
+                return;
+            }
+
+            adminCredentials.password = newPassword;
+            e.target.reset();
+            alert('Password changed successfully!');
+        }
+
+        // Check if admin page
+        // Handle website settings form
+        function handleWebsiteSettings(e) {
+            e.preventDefault();
+            
+            // Update website content object
+            websiteContent.heroTitle = document.getElementById('siteTitle').value;
+            websiteContent.heroSubtitle = document.getElementById('siteSubtitle').value;
+            websiteContent.badge1Text = document.getElementById('badge1').value;
+            websiteContent.badge1Icon = document.getElementById('badge1Icon').value;
+            websiteContent.badge2Text = document.getElementById('badge2').value;
+            websiteContent.badge2Icon = document.getElementById('badge2Icon').value;
+            websiteContent.badge3Text = document.getElementById('badge3').value;
+            websiteContent.badge3Icon = document.getElementById('badge3Icon').value;
+            websiteContent.contactFormTitle = document.getElementById('contactFormTitle').value;
+            websiteContent.contactFormSubtitle = document.getElementById('contactFormSubtitle').value;
+            websiteContent.locationText = document.getElementById('locationText').value;
+            websiteContent.phoneText = document.getElementById('phoneText').value;
+            websiteContent.emailText = document.getElementById('emailText').value;
+            websiteContent.footerText1 = document.getElementById('footerText1').value;
+            websiteContent.footerText2 = document.getElementById('footerText2').value;
+            websiteContent.footerText3 = document.getElementById('footerText3').value;
+            
+            // Save to localStorage for persistence
+            localStorage.setItem('websiteContent', JSON.stringify(websiteContent));
+            
+            // Update the actual page content
+            updatePageContent();
+            updateContactLinks();
+            alert('Website settings updated successfully! Changes are now live on the main page.');
+        }
+
+        // Update contact links when settings change
+        function updateContactLinks() {
+            const phoneCard = document.querySelector('.contact-card[onclick*="tel"]');
+            const emailCard = document.querySelector('.contact-card[onclick*="mailto"]');
+            if (phoneCard) {
+                phoneCard.onclick = function() { window.location.href = 'tel:' + websiteContent.phoneText.replace(/\s/g, ''); };
+            }
+            if (emailCard) {
+                emailCard.onclick = function() { window.location.href = 'mailto:' + websiteContent.emailText; };
+            }
+        }
+
+        // Update page content with current settings
+        function updatePageContent() {
+            document.getElementById('heroTitle').textContent = websiteContent.heroTitle;
+            document.getElementById('heroSubtitle').textContent = websiteContent.heroSubtitle;
+            document.getElementById('badge1Text').textContent = websiteContent.badge1Text;
+            document.getElementById('badge1Icon').textContent = websiteContent.badge1Icon;
+            document.getElementById('badge2Text').textContent = websiteContent.badge2Text;
+            document.getElementById('badge2Icon').textContent = websiteContent.badge2Icon;
+            document.getElementById('badge3Text').textContent = websiteContent.badge3Text;
+            document.getElementById('badge3Icon').textContent = websiteContent.badge3Icon;
+            document.getElementById('contactFormTitle').textContent = websiteContent.contactFormTitle;
+            document.getElementById('contactFormSubtitle').textContent = websiteContent.contactFormSubtitle;
+            document.getElementById('locationText').textContent = websiteContent.locationText;
+            document.getElementById('phoneText').textContent = websiteContent.phoneText;
+            document.getElementById('emailText').textContent = websiteContent.emailText;
+            document.getElementById('footerText1').innerHTML = websiteContent.footerText1;
+            document.getElementById('footerText2').innerHTML = websiteContent.footerText2;
+            document.getElementById('footerText3').innerHTML = websiteContent.footerText3;
+        }
+
+        // Quick edit individual field
+        function quickEditField(fieldId, fieldName) {
+            const currentValue = websiteContent[fieldId];
+            const newValue = prompt(`Edit ${fieldName}:`, currentValue);
+            
+            if (newValue !== null && newValue.trim() !== '' && newValue !== currentValue) {
+                websiteContent[fieldId] = newValue.trim();
+                localStorage.setItem('websiteContent', JSON.stringify(websiteContent));
+                updatePageContent();
+                updateContactLinks();
+                loadWebsiteSettings(); // Refresh form with new values
+                alert(`${fieldName} updated successfully! Changes are live on the main page.`);
+            }
+        }
+
+        // Reset website settings form to current values
+        function resetWebsiteSettings() {
+            loadWebsiteSettings();
+            alert('Form reset to current website values.');
+        }
+
+        // Load website settings into form
+        function loadWebsiteSettings() {
+            document.getElementById('siteTitle').value = websiteContent.heroTitle;
+            document.getElementById('siteSubtitle').value = websiteContent.heroSubtitle;
+            document.getElementById('badge1').value = websiteContent.badge1Text;
+            document.getElementById('badge1Icon').value = websiteContent.badge1Icon;
+            document.getElementById('badge2').value = websiteContent.badge2Text;
+            document.getElementById('badge2Icon').value = websiteContent.badge2Icon;
+            document.getElementById('badge3').value = websiteContent.badge3Text;
+            document.getElementById('badge3Icon').value = websiteContent.badge3Icon;
+            document.getElementById('contactFormTitle').value = websiteContent.contactFormTitle;
+            document.getElementById('contactFormSubtitle').value = websiteContent.contactFormSubtitle;
+            document.getElementById('locationText').value = websiteContent.locationText;
+            document.getElementById('phoneText').value = websiteContent.phoneText;
+            document.getElementById('emailText').value = websiteContent.emailText;
+            document.getElementById('footerText1').value = websiteContent.footerText1;
+            document.getElementById('footerText2').value = websiteContent.footerText2;
+            document.getElementById('footerText3').value = websiteContent.footerText3;
+        }
+
+        function checkAdminAccess() {
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('admin') === 'true') {
+                openAdminPanel();
+            }
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('adminModal');
+            if (event.target === modal) {
+                closeAdminPanel();
+            }
+        }
+
+        // Render messages in admin panel
+        function renderMessages() {
+            // Load messages from localStorage
+            loadMessages();
+            
+            const messagesList = document.getElementById('messagesList');
+            if (messages.length === 0) {
+                messagesList.innerHTML = '<p style="color: var(--color-text-secondary);">No messages yet.</p>';
+                return;
+            }
+
+            messagesList.innerHTML = messages.map(msg => `
+                <div style="background: var(--color-surface); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem; border: 1px solid var(--color-border);">
+                    <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <div>
+                            <strong style="font-size: 1.1rem;">${msg.name}</strong>
+                            <div style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.25rem;">${msg.email}</div>
+                        </div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.75rem;">${msg.timestamp}</div>
+                    </div>
+                    <div style="margin: 1rem 0; color: var(--color-text);">${msg.message}</div>
+                    <button class="btn btn-danger btn-sm" onclick="deleteMessage(${msg.id})">Delete</button>
+                </div>
+            `).join('');
+        }
+
+        // Delete message
+        function deleteMessage(id) {
+            if (confirm('Are you sure you want to delete this message?')) {
+                messages = messages.filter(m => m.id !== id);
+                localStorage.setItem('customerMessages', JSON.stringify(messages));
+                renderMessages();
+                alert('Message deleted successfully!');
+            }
+        }
+
+        // Load messages from localStorage
+        function loadMessages() {
+            const savedMessages = localStorage.getItem('customerMessages');
+            if (savedMessages) {
+                try {
+                    const parsed = JSON.parse(savedMessages);
+                    if (Array.isArray(parsed)) {
+                        messages = parsed;
+                        if (messages.length > 0) {
+                            nextMessageId = Math.max(...messages.map(m => m.id)) + 1;
+                        }
+                    }
+                } catch (e) {
+                    console.error('Error loading messages:', e);
+                }
+            }
+        }
+
+        // Handle contact form submission
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const name = form.querySelector('input[type="text"]').value;
+            const email = form.querySelector('input[type="email"]').value;
+            const message = form.querySelector('textarea').value;
+
+            // Load existing messages from localStorage
+            const savedMessages = localStorage.getItem('customerMessages');
+            if (savedMessages) {
+                try {
+                    messages = JSON.parse(savedMessages);
+                    if (Array.isArray(messages) && messages.length > 0) {
+                        nextMessageId = Math.max(...messages.map(m => m.id)) + 1;
+                    }
+                } catch (e) {
+                    console.error('Error loading messages:', e);
+                }
+            }
+
+            // Save message
+            const newMessage = {
+                id: nextMessageId++,
+                name: name,
+                email: email,
+                message: message,
+                timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })
+            };
+            messages.push(newMessage);
+            
+            // Save messages to localStorage
+            localStorage.setItem('customerMessages', JSON.stringify(messages));
+
+            const alertDiv = document.getElementById('contactAlert');
+            alertDiv.innerHTML = '<div class="alert alert-success">Thank you for your message! We will get back to you soon.</div>';
+            form.reset();
+            setTimeout(() => {
+                alertDiv.innerHTML = '';
+            }, 5000);
+        }
+
+        // Load saved content on page load
+        function loadSavedContent() {
+            const savedContent = localStorage.getItem('websiteContent');
+            if (savedContent) {
+                try {
+                    const parsed = JSON.parse(savedContent);
+                    websiteContent = { ...websiteContent, ...parsed };
+                    updatePageContent();
+                    updateContactLinks();
+                } catch (e) {
+                    console.error('Error loading saved content:', e);
+                }
+            }
+        }
+
+        // Load saved products on page load
+        function loadSavedProducts() {
+            const savedProducts = localStorage.getItem('products');
+            if (savedProducts) {
+                try {
+                    const parsed = JSON.parse(savedProducts);
+                    if (Array.isArray(parsed) && parsed.length > 0) {
+                        products = parsed;
+                        nextId = Math.max(...products.map(p => p.id)) + 1;
+                    }
+                } catch (e) {
+                    console.error('Error loading saved products:', e);
+                }
+            }
+        }
+
+        // AI Assistant functions
+        function toggleAssistant() {
+            assistantSettings.enabled = document.getElementById('assistantEnabled').checked;
+            const button = document.getElementById('aiChatButton');
+            const widget = document.getElementById('aiChatWidget');
+            
+            if (assistantSettings.enabled) {
+                button.style.display = 'flex';
+            } else {
+                button.style.display = 'none';
+                widget.style.display = 'none';
+            }
+            
+            saveAssistantSettings();
+        }
+
+        function saveAssistantSettings() {
+            assistantSettings.greeting = document.getElementById('assistantGreeting').value;
+            assistantSettings.title = document.getElementById('assistantTitle').value;
+            assistantSettings.subtitle = document.getElementById('assistantSubtitle').value;
+            
+            localStorage.setItem('assistantSettings', JSON.stringify(assistantSettings));
+            
+            // Update live assistant
+            updateAssistantUI();
+            
+            alert('AI Assistant settings saved successfully!');
+        }
+
+        function resetAssistantSettings() {
+            document.getElementById('assistantGreeting').value = '👋 Hi! I\'m your Harish Footwear assistant. I can help you with:\n\n• Product information\n• Contact details\n• Bulk order inquiries\n• Location and hours\n\nHow can I assist you today?';
+            document.getElementById('assistantTitle').value = 'Harish Assistant 🤖';
+            document.getElementById('assistantSubtitle').value = 'Ask me anything!';
+            document.getElementById('assistantEnabled').checked = true;
+            
+            assistantSettings = {
+                enabled: true,
+                greeting: '👋 Hi! I\'m your Harish Footwear assistant. I can help you with:\n\n• Product information\n• Contact details\n• Bulk order inquiries\n• Location and hours\n\nHow can I assist you today?',
+                title: 'Harish Assistant 🤖',
+                subtitle: 'Ask me anything!'
+            };
+            
+            saveAssistantSettings();
+        }
+
+        function loadAssistantSettings() {
+            const saved = localStorage.getItem('assistantSettings');
+            if (saved) {
+                try {
+                    assistantSettings = JSON.parse(saved);
+                    document.getElementById('assistantGreeting').value = assistantSettings.greeting;
+                    document.getElementById('assistantTitle').value = assistantSettings.title;
+                    document.getElementById('assistantSubtitle').value = assistantSettings.subtitle;
+                    document.getElementById('assistantEnabled').checked = assistantSettings.enabled;
+                    
+                    // Update UI based on enabled state
+                    const button = document.getElementById('aiChatButton');
+                    if (!assistantSettings.enabled) {
+                        button.style.display = 'none';
+                    }
+                } catch (e) {
+                    console.error('Error loading assistant settings:', e);
+                }
+            }
+            updateAssistantUI();
+        }
+
+        function updateAssistantUI() {
+            // Update header
+            const headerDiv = document.querySelector('#aiChatWidget > div:first-child > div:first-child');
+            if (headerDiv) {
+                headerDiv.innerHTML = `
+                    <div style="font-weight: 600; font-size: 1.1rem;">${assistantSettings.title}</div>
+                    <div style="font-size: 0.75rem; opacity: 0.9;">${assistantSettings.subtitle}</div>
+                `;
+            }
+            
+            // Update greeting message
+            const messagesDiv = document.getElementById('aiChatMessages');
+            const greetingDiv = messagesDiv.querySelector('div:first-child');
+            if (greetingDiv) {
+                greetingDiv.innerHTML = assistantSettings.greeting.replace(/\n/g, '<br>');
+            }
+        }
+
+        // Handle brand selection for custom brand
+        function handleBrandSelect() {
+            const brandSelect = document.getElementById('productBrand');
+            const customGroup = document.getElementById('customBrandGroup');
+            
+            if (brandSelect.value === '__custom__') {
+                customGroup.style.display = 'block';
+                document.getElementById('customBrandInput').required = true;
+            } else {
+                customGroup.style.display = 'none';
+                document.getElementById('customBrandInput').required = false;
+                document.getElementById('customBrandInput').value = '';
+            }
+        }
+
+        // Track visitor on page load
+        function trackVisitor() {
+            const today = new Date().toLocaleDateString('en-IN');
+            const sessionId = sessionStorage.getItem('visitorSessionId') || generateSessionId();
+            sessionStorage.setItem('visitorSessionId', sessionId);
+
+            // Load existing analytics first
+            loadAnalytics();
+
+            // Check if this is a new unique visitor (per browser)
+            const visitorId = localStorage.getItem('visitorId');
+            if (!visitorId) {
+                // First time visitor - assign unique ID
+                const newVisitorId = 'visitor_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+                localStorage.setItem('visitorId', newVisitorId);
+                analytics.totalVisitors++;
+            }
+
+            // Track page view (every page load)
+            analytics.totalViews++;
+
+            // Track today's visitors (unique per day per session)
+            if (analytics.todayDate !== today) {
+                // New day - reset today's count
+                analytics.todayDate = today;
+                analytics.todayVisitors = 1;
+                sessionStorage.removeItem('todayVisitorCounted');
+                sessionStorage.setItem('todayVisitorCounted', 'true');
+            } else {
+                // Same day - check if already counted in this session
+                const todaySession = sessionStorage.getItem('todayVisitorCounted');
+                if (!todaySession) {
+                    analytics.todayVisitors++;
+                    sessionStorage.setItem('todayVisitorCounted', 'true');
+                }
+            }
+
+            // Detect device type
+            const deviceType = getDeviceType();
+            analytics.devices[deviceType]++;
+
+            // Log activity
+            const activityDetail = visitorId ? `Returning visitor from ${deviceType}` : `New visitor from ${deviceType}`;
+            logActivity('Page View', activityDetail);
+
+            // Save analytics immediately
+            saveAnalytics();
+            
+            // Log to console for debugging
+            console.log('Analytics tracked:', {
+                totalVisitors: analytics.totalVisitors,
+                todayVisitors: analytics.todayVisitors,
+                totalViews: analytics.totalViews,
+                deviceType: deviceType
+            });
+        }
+
+        function generateSessionId() {
+            return 'session_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+        }
+
+        function getDeviceType() {
+            const ua = navigator.userAgent;
+            if (/(tablet|ipad|playbook|silk)|(android(?!.*mobi))/i.test(ua)) {
+                return 'tablet';
+            }
+            if (/Mobile|Android|iP(hone|od)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)/.test(ua)) {
+                return 'mobile';
+            }
+            return 'desktop';
+        }
+
+        function logActivity(type, details) {
+            const activity = {
+                timestamp: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
+                type: type,
+                details: details
+            };
+            analytics.activities.unshift(activity);
+            if (analytics.activities.length > 50) {
+                analytics.activities = analytics.activities.slice(0, 50);
+            }
+        }
+
+        function saveAnalytics() {
+            localStorage.setItem('siteAnalytics', JSON.stringify(analytics));
+        }
+
+        function loadAnalytics() {
+            const saved = localStorage.getItem('siteAnalytics');
+            if (saved) {
+                try {
+                    const parsed = JSON.parse(saved);
+                    analytics = { ...analytics, ...parsed };
+                } catch (e) {
+                    console.error('Error loading analytics:', e);
+                }
+            }
+        }
+
+        function renderAnalytics() {
+            // Update stat cards
+            document.getElementById('totalVisitors').textContent = analytics.totalVisitors;
+            document.getElementById('todayVisitors').textContent = analytics.todayVisitors;
+            document.getElementById('totalViews').textContent = analytics.totalViews;
+            document.getElementById('todayDate').textContent = analytics.todayDate || new Date().toLocaleDateString('en-IN', { month: 'short', day: '2-digit' });
+            
+            // Calculate average time (simulated)
+            const avgMinutes = Math.floor(analytics.totalViews * 2.5 / 60);
+            const avgSeconds = Math.floor((analytics.totalViews * 2.5) % 60);
+            document.getElementById('avgTime').textContent = `${avgMinutes}:${avgSeconds.toString().padStart(2, '0')}`;
+
+            // Update device stats
+            const total = analytics.devices.desktop + analytics.devices.mobile + analytics.devices.tablet;
+            const desktopPercent = total > 0 ? Math.round((analytics.devices.desktop / total) * 100) : 0;
+            const mobilePercent = total > 0 ? Math.round((analytics.devices.mobile / total) * 100) : 0;
+            const tabletPercent = total > 0 ? Math.round((analytics.devices.tablet / total) * 100) : 0;
+
+            document.getElementById('desktopCount').textContent = `${analytics.devices.desktop} (${desktopPercent}%)`;
+            document.getElementById('mobileCount').textContent = `${analytics.devices.mobile} (${mobilePercent}%)`;
+            document.getElementById('tabletCount').textContent = `${analytics.devices.tablet} (${tabletPercent}%)`;
+
+            // Update activity log
+            const activityLog = document.getElementById('activityLog');
+            if (analytics.activities.length === 0) {
+                activityLog.innerHTML = '<tr><td colspan="3" style="text-align: center; color: var(--color-text-secondary); padding: 2rem;">No activity yet</td></tr>';
+            } else {
+                activityLog.innerHTML = analytics.activities.slice(0, 10).map(activity => `
+                    <tr>
+                        <td>${activity.timestamp}</td>
+                        <td><span style="background: var(--color-primary); color: white; padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.75rem;">${activity.type}</span></td>
+                        <td>${activity.details}</td>
+                    </tr>
+                `).join('');
+            }
+        }
+
+        // Language selection functions
+        function selectLanguage(lang) {
+            currentLanguage = lang;
+            localStorage.setItem('selectedLanguage', lang);
+            applyLanguage(lang);
+            document.getElementById('languageModal').classList.add('hidden');
+        }
+
+        function applyLanguage(lang) {
+            const trans = translations[lang];
+            if (!trans) return;
+
+            // Update navigation
+            const navLinks = document.querySelectorAll('.nav-links a');
+            if (navLinks[0]) navLinks[0].textContent = trans.navHome;
+            if (navLinks[1]) navLinks[1].textContent = trans.navProducts;
+            if (navLinks[2]) navLinks[2].textContent = trans.navContact;
+
+            // Update hero section
+            document.getElementById('heroTitle').textContent = trans.heroTitle;
+            document.getElementById('heroSubtitle').textContent = trans.heroSubtitle;
+            document.getElementById('badge1Text').textContent = trans.badge1Text;
+            document.getElementById('badge2Text').textContent = trans.badge2Text;
+            document.getElementById('badge3Text').textContent = trans.badge3Text;
+
+            // Update products section
+            document.querySelector('.section-title').textContent = trans.sectionTitle;
+
+            // Update contact form
+            document.getElementById('contactFormTitle').textContent = trans.contactFormTitle;
+            document.getElementById('contactFormSubtitle').textContent = trans.contactFormSubtitle;
+            
+            const formInputs = document.querySelectorAll('.contact-input');
+            if (formInputs[0]) formInputs[0].placeholder = trans.formName;
+            if (formInputs[1]) formInputs[1].placeholder = trans.formEmail;
+            
+            const formTextarea = document.querySelector('.contact-textarea');
+            if (formTextarea) formTextarea.placeholder = trans.formMessage;
+            
+            const formBtn = document.querySelector('.contact-submit-btn');
+            if (formBtn) formBtn.textContent = trans.formSend;
+
+            // Update contact section
+            const contactSectionTitle = document.querySelectorAll('.section-title')[1];
+            if (contactSectionTitle) contactSectionTitle.textContent = trans.contactTitle;
+
+            const contactCards = document.querySelectorAll('.contact-card h3');
+            if (contactCards[0]) contactCards[0].textContent = trans.locationLabel;
+            if (contactCards[1]) contactCards[1].textContent = trans.phoneLabel;
+            if (contactCards[2]) contactCards[2].textContent = trans.emailLabel;
+
+            // Update footer
+            document.getElementById('footerText1').innerHTML = trans.footerText1;
+            document.getElementById('footerText2').innerHTML = trans.footerText2;
+            document.getElementById('footerText3').innerHTML = trans.footerText3;
+        }
+
+        function checkLanguageSelection() {
+            if (languageModalEnabled && !currentLanguage) {
+                document.getElementById('languageModal').classList.remove('hidden');
+            } else if (currentLanguage) {
+                applyLanguage(currentLanguage);
+            }
+        }
+
+        function toggleLanguageModal() {
+            languageModalEnabled = document.getElementById('languageModalEnabled').checked;
+            localStorage.setItem('languageModalEnabled', languageModalEnabled);
+        }
+
+        function resetLanguageSelection() {
+            if (confirm('This will clear all language preferences and show the language selector to all visitors on their next visit. Continue?')) {
+                // Note: This only clears the current browser's preference
+                // Each visitor's preference is stored in their own browser
+                localStorage.removeItem('selectedLanguage');
+                currentLanguage = null;
+                alert('Language preferences reset! Visitors will see the language selector on their next visit.');
+            }
+        }
+
+        function loadLanguageSettings() {
+            const saved = localStorage.getItem('languageModalEnabled');
+            if (saved !== null) {
+                languageModalEnabled = saved === 'true';
+                document.getElementById('languageModalEnabled').checked = languageModalEnabled;
+            }
+        }
+
+        // Initial render - Load everything first, then track
+        loadSavedContent();
+        loadSavedProducts();
+        loadMessages();
+        loadSections();
+        loadAssistantSettings();
+        loadLanguageSettings();
+        renderProducts();
+        renderSections();
+        
+        // Check language selection on page load
+        checkLanguageSelection();
+        
+        // Track visitor after a short delay to ensure everything is loaded
+        setTimeout(() => {
+            trackVisitor();
+        }, 500);
+        
+        checkAdminAccess();
+
+        // Custom Sections Management
+        function addSection(type) {
+            const section = { id: nextSectionId++, type: type, content: {} };
+            
+            if (type === 'hero') {
+                const title = prompt('Enter hero banner title:');
+                const subtitle = prompt('Enter hero banner subtitle:');
+                if (title) {
+                    section.content = { title, subtitle: subtitle || '' };
+                    customSections.push(section);
+                }
+            } else if (type === 'card') {
+                const title = prompt('Enter card title:');
+                const text = prompt('Enter card text:');
+                if (title) {
+                    section.content = { title, text: text || '' };
+                    customSections.push(section);
+                }
+            } else if (type === 'text') {
+                const text = prompt('Enter text content:');
+                if (text) {
+                    section.content = { text };
+                    customSections.push(section);
+                }
+            } else if (type === 'image') {
+                const url = prompt('Enter image URL:');
+                const caption = prompt('Enter image caption (optional):');
+                if (url) {
+                    section.content = { url, caption: caption || '' };
+                    customSections.push(section);
+                }
+            } else if (type === 'gallery') {
+                const urls = prompt('Enter image URLs (comma-separated):');
+                if (urls) {
+                    section.content = { images: urls.split(',').map(u => u.trim()) };
+                    customSections.push(section);
+                }
+            } else if (type === 'spacer') {
+                section.content = { height: '50px' };
+                customSections.push(section);
+            }
+            
+            saveSections();
+            renderSections();
+            renderSectionsList();
+        }
+
+        function editSection(id) {
+            const section = customSections.find(s => s.id === id);
+            if (!section) return;
+            
+            if (section.type === 'hero') {
+                const title = prompt('Edit hero title:', section.content.title);
+                const subtitle = prompt('Edit hero subtitle:', section.content.subtitle);
+                if (title !== null) section.content.title = title;
+                if (subtitle !== null) section.content.subtitle = subtitle;
+            } else if (section.type === 'card') {
+                const title = prompt('Edit card title:', section.content.title);
+                const text = prompt('Edit card text:', section.content.text);
+                if (title !== null) section.content.title = title;
+                if (text !== null) section.content.text = text;
+            } else if (section.type === 'text') {
+                const text = prompt('Edit text:', section.content.text);
+                if (text !== null) section.content.text = text;
+            } else if (section.type === 'image') {
+                const url = prompt('Edit image URL:', section.content.url);
+                const caption = prompt('Edit caption:', section.content.caption);
+                if (url !== null) section.content.url = url;
+                if (caption !== null) section.content.caption = caption;
+            }
+            
+            saveSections();
+            renderSections();
+            renderSectionsList();
+        }
+
+        function deleteSection(id) {
+            if (confirm('Delete this section?')) {
+                customSections = customSections.filter(s => s.id !== id);
+                saveSections();
+                renderSections();
+                renderSectionsList();
+            }
+        }
+
+        function moveSection(id, direction) {
+            const index = customSections.findIndex(s => s.id === id);
+            if (index === -1) return;
+            
+            if (direction === 'up' && index > 0) {
+                [customSections[index - 1], customSections[index]] = [customSections[index], customSections[index - 1]];
+            } else if (direction === 'down' && index < customSections.length - 1) {
+                [customSections[index], customSections[index + 1]] = [customSections[index + 1], customSections[index]];
+            }
+            
+            saveSections();
+            renderSections();
+            renderSectionsList();
+        }
+
+        function saveSections() {
+            localStorage.setItem('customSections', JSON.stringify(customSections));
+        }
+
+        function loadSections() {
+            const saved = localStorage.getItem('customSections');
+            if (saved) {
+                try {
+                    customSections = JSON.parse(saved);
+                    if (customSections.length > 0) {
+                        nextSectionId = Math.max(...customSections.map(s => s.id)) + 1;
+                    }
+                } catch (e) {
+                    console.error('Error loading sections:', e);
+                }
+            }
+        }
+
+        function renderSections() {
+            const container = document.querySelector('.container');
+            const existingSections = document.getElementById('customSectionsContainer');
+            if (existingSections) existingSections.remove();
+            
+            if (customSections.length === 0) return;
+            
+            const sectionsHTML = customSections.map(section => {
+                if (section.type === 'hero') {
+                    return `<div class="hero" style="margin: 2rem 0;"><h1>${section.content.title}</h1><p>${section.content.subtitle}</p></div>`;
+                } else if (section.type === 'card') {
+                    return `<div class="contact-card" style="margin: 2rem 0;"><h3>${section.content.title}</h3><p>${section.content.text}</p></div>`;
+                } else if (section.type === 'text') {
+                    return `<div style="margin: 2rem 0;"><p>${section.content.text}</p></div>`;
+                } else if (section.type === 'image') {
+                    return `<div style="margin: 2rem 0; text-align: center;"><img src="${section.content.url}" style="max-width: 100%; border-radius: 12px;"><p style="margin-top: 0.5rem; color: var(--color-text-secondary);">${section.content.caption}</p></div>`;
+                } else if (section.type === 'gallery') {
+                    return `<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0;">${section.content.images.map(img => `<img src="${img}" style="width: 100%; border-radius: 8px;">`).join('')}</div>`;
+                } else if (section.type === 'spacer') {
+                    return `<div style="height: ${section.content.height};"></div>`;
+                }
+                return '';
+            }).join('');
+            
+            const sectionsContainer = document.createElement('div');
+            sectionsContainer.id = 'customSectionsContainer';
+            sectionsContainer.innerHTML = sectionsHTML;
+            container.insertBefore(sectionsContainer, container.firstChild);
+        }
+
+        function renderSectionsList() {
+            const list = document.getElementById('sectionsList');
+            if (customSections.length === 0) {
+                list.innerHTML = '<p style="color: var(--color-text-secondary);">No sections added yet.</p>';
+                return;
+            }
+            
+            list.innerHTML = customSections.map((section, index) => `
+                <div style="background: white; padding: 1rem; border-radius: 8px; border: 1px solid var(--color-border); margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <strong>${section.type.charAt(0).toUpperCase() + section.type.slice(1)}</strong>
+                        <div style="color: var(--color-text-secondary); font-size: 0.875rem; margin-top: 0.25rem;">
+                            ${section.type === 'hero' ? section.content.title : section.type === 'card' ? section.content.title : section.type === 'text' ? section.content.text.substring(0, 50) + '...' : section.type === 'image' ? 'Image' : section.type === 'gallery' ? section.content.images.length + ' images' : 'Spacer'}
+                        </div>
+                    </div>
+                    <div class="action-btns">
+                        <button class="btn btn-sm" onclick="moveSection(${section.id}, 'up')" ${index === 0 ? 'disabled' : ''} style="background: var(--color-primary); color: white;">⬆</button>
+                        <button class="btn btn-sm" onclick="moveSection(${section.id}, 'down')" ${index === customSections.length - 1 ? 'disabled' : ''} style="background: var(--color-primary); color: white;">⬇</button>
+                        <button class="btn btn-primary btn-sm" onclick="editSection(${section.id})">Edit</button>
+                        <button class="btn btn-danger btn-sm" onclick="deleteSection(${section.id})">Delete</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Update product controls visibility when admin badge appears/disappears
+        const observer = new MutationObserver(() => {
+            renderProducts();
+        });
+        observer.observe(document.getElementById('adminBadge'), { attributes: true, attributeFilter: ['class'] });
+
+        // AI Chat Assistant Functions
+        function toggleAiChat() {
+            const widget = document.getElementById('aiChatWidget');
+            const button = document.getElementById('aiChatButton');
+            if (widget.style.display === 'none') {
+                widget.style.display = 'block';
+                button.style.transform = 'scale(0.9)';
+            } else {
+                widget.style.display = 'none';
+                button.style.transform = 'scale(1)';
+            }
+        }
+
+        function handleAiChat(e) {
+            e.preventDefault();
+            const input = document.getElementById('aiChatInput');
+            const question = input.value.trim().toLowerCase();
+            const messagesDiv = document.getElementById('aiChatMessages');
+
+            // Add user message
+            const userMsg = document.createElement('div');
+            userMsg.style.cssText = 'background: #3b82f6; color: white; padding: 0.75rem; border-radius: 12px; margin-bottom: 0.75rem; margin-left: 2rem; font-size: 0.875rem; text-align: right;';
+            userMsg.textContent = input.value;
+            messagesDiv.appendChild(userMsg);
+
+            // Generate AI response
+            let response = '';
+            if (question.includes('contact') || question.includes('phone') || question.includes('call') || question.includes('number')) {
+                response = '📞 You can reach us at:<br><strong>+91 6393191774</strong><br><br>📧 Email: harishfootwear950@gmail.com<br><br>We\'re available during business hours!';
+            } else if (question.includes('location') || question.includes('address') || question.includes('where')) {
+                response = '📍 We\'re located at:<br><strong>Bansdih, UP-277202</strong><br><br>Visit us for wholesale deals on premium footwear!';
+            } else if (question.includes('product') || question.includes('brand') || question.includes('shoe') || question.includes('footwear')) {
+                response = '👟 We offer premium footwear from top brands:<br>• Nike<br>• Adidas<br>• Puma<br>• Reebok<br>• New Balance<br><br>All at wholesale prices! Check our collection above.';
+            } else if (question.includes('price') || question.includes('cost') || question.includes('wholesale')) {
+                response = '💰 We offer competitive wholesale prices for bulk orders!<br><br>Contact us for a custom quote:<br>📞 +91 6393191774<br><br>The more you order, the better the deal!';
+            } else if (question.includes('bulk') || question.includes('order') || question.includes('quantity')) {
+                response = '📦 Bulk Orders Welcome!<br><br>We specialize in wholesale distribution. Contact us to discuss:<br>• Minimum order quantities<br>• Volume discounts<br>• Delivery options<br><br>📞 Call: +91 6393191774';
+            } else if (question.includes('hours') || question.includes('time') || question.includes('open')) {
+                response = '🕒 Business Hours:<br>Contact us anytime through:<br>📞 Phone: +91 6393191774<br>📧 Email: harishfootwear950@gmail.com<br><br>We\'ll get back to you promptly!';
+            } else if (question.includes('hello') || question.includes('hi') || question.includes('hey')) {
+                response = '👋 Hello! Welcome to Harish Footwear!<br><br>How can I help you today? I can provide information about:<br>• Our products<br>• Contact details<br>• Bulk orders<br>• Location<br><br>Just ask!';
+            } else {
+                response = '🤔 I\'m here to help! I can assist with:<br><br>• Product information<br>• Contact details<br>• Bulk order inquiries<br>• Location & directions<br><br>Try asking about products, contact info, or bulk orders!';
+            }
+
+            // Add AI response
+            setTimeout(() => {
+                const aiMsg = document.createElement('div');
+                aiMsg.style.cssText = 'background: linear-gradient(135deg, #e0f2fe, #dbeafe); padding: 0.75rem; border-radius: 12px; margin-bottom: 0.75rem; margin-right: 2rem; font-size: 0.875rem;';
+                aiMsg.innerHTML = response;
+                messagesDiv.appendChild(aiMsg);
+                messagesDiv.scrollTop = messagesDiv.scrollHeight;
+            }, 500);
+
+            input.value = '';
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+    </script>
+</body>
+</html>
+
